@@ -1,0 +1,28 @@
+{
+  "name": "zoau-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server exposing ZOAU Python API documentation as resources",
+  "main": "build/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "zoau",
+    "documentation",
+    "mainframe",
+    "z/os"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  }
+}
